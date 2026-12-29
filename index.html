@@ -77,7 +77,7 @@
 
         .games-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 18px;
             margin-bottom: 26px;
         }
@@ -106,6 +106,7 @@
         .card-bm { border-color: #4CAF50; background: linear-gradient(180deg, #ffffff 0%, #f1f8e9 100%); }
         .card-en { border-color: #2196F3; background: linear-gradient(180deg, #ffffff 0%, #e3f2fd 100%); }
         .card-kgnd { border-color: #ff9800; background: linear-gradient(180deg, #ffffff 0%, #fff8e1 100%); }
+        .card-zh { border-color: #e91e63; background: linear-gradient(180deg, #ffffff 0%, #fce4ec 100%); }
 
         .game-icon {
             font-size: 3.2em;
@@ -124,6 +125,7 @@
         .card-bm .game-subject { background: #c8e6c9; color: #1b5e20; }
         .card-en .game-subject { background: #bbdefb; color: #0d47a1; }
         .card-kgnd .game-subject { background: #ffe0b2; color: #e65100; }
+        .card-zh .game-subject { background: #f8bbd0; color: #880e4f; }
 
         .game-title {
             font-size: 1.28em;
@@ -162,6 +164,7 @@
         .card-bm .play-btn { background: linear-gradient(135deg, #43a047, #2e7d32); }
         .card-en .play-btn { background: linear-gradient(135deg, #1e88e5, #1565c0); }
         .card-kgnd .play-btn { background: linear-gradient(135deg, #fb8c00, #ef6c00); }
+        .card-zh .play-btn { background: linear-gradient(135deg, #ec407a, #c2185b); }
 
         .shared-note {
             background: #e3f2fd;
@@ -270,10 +273,21 @@
                 </div>
                 <span class="play-btn">🚀 开始练习 (Mula)</span>
             </a>
+
+            <!-- Game 4: Year 1 Chinese 4-Tones & Initials -->
+            <a class="game-card card-zh" href="https://sisheng-shengmu.netlify.app/">
+                <div>
+                    <div class="game-icon">🏮</div>
+                    <span class="game-subject">华文 · Bahasa Cina (一年级)</span>
+                    <div class="game-title">华文四声与声母</div>
+                    <div class="game-sub">Pinyin Tones &amp; Initials</div>
+                </div>
+                <span class="play-btn">🚀 开始练习 (开始)</span>
+            </a>
         </div>
 
         <div class="shared-note">
-            🔑 三个游戏共用同一个学生账号与密码（PIN），无需重复注册！
+            🔑 国语词汇、英文词汇、人称代词共用同一个学生账号与密码（PIN），无需重复注册！（华文拼音为免登录直接练习）
         </div>
 
         <div class="teacher-footer">
